@@ -112,6 +112,84 @@
                 </ul>
         </section>
 <footer>
+    <section><!-- Contact Form-->
+            <h2>For busy bodies, fill out the below field and I'll get back to you:</h2>
+            <form action="#">
+                <label><!-- Name Field-->
+                    First Name:
+                    <input type="text" name="first" placeholder="First" required>
+                </label>
+                <label>
+                    Last Name:
+                    <input type="text" name="last" placeholder="Notfirst" required>
+                </label>
+                <br>
+                <label><!-- Phone Field -->
+                    Phone number:
+                    <input type="number" name="phone" placeholder="1234567890">
+                </label>
+                <br>
+                <label><!-- Email Field -->
+                    Email:
+                    <input type="email" name="email" placeholder="myemail@email.com">
+                </label>
+                <br>
+                <label>><!-- Contact Reason Field -->
+                    Reason for contacting:
+                    <br>
+                    <textarea
+                    name="reason" placeholder="Put why you would like me to bug you here.:> " required
+                    ></textarea>
+                </label>
+                <br>
+                <label><!-- Contact Method Field -->
+                    Prefered contact method:
+                    <select name="pref_contact" required>
+                        <option value="">-Select a contact option:-</option>
+                        <option value="phone">Phone</option>
+                        <option value="email">Email</option>
+                    </select>
+                </label>
+                <div><!-- Contact Time Field -->
+                        Select prefered contact times:
+                        <br><!-- Monday Time Field -->
+                        <label><input type="checkbox" name="M">Monday</label> | 
+                        <label>Start time:<input type="time" name="M_Start"></label> 
+                        <label>End time:<input type="time" name="M_End"></label>
+                        <br><!-- Tuesday Time Field -->
+                        <label><input type="checkbox" name="Tu">Tuesday</label> | 
+                        <label>Start time:<input type="time" name="Tu_Start"></label> 
+                        <label>End time:<input type="time" name="Tu_End"></label>
+                        <br><!-- Wednesday Time Field -->
+                        <label><input type="checkbox" name="W">Wednesday</label> | 
+                        <label>Start time:<input type="time" name="W_Start"></label> 
+                        <label>End time:<input type="time" name="W_End"></label>
+                        <br><!-- Thursday Time Field -->
+                        <label><input type="checkbox" name="Th">Thursday</label> | 
+                        <label>Start time:<input type="time" name="Th_Start"></label> 
+                        <label>End time:<input type="time" name="Th_End"></label>
+                        <br><!-- Friday Time Field -->
+                       <label><input type="checkbox" name="F">Friday Start</label> | 
+                       <label>Start time:<input type="time" name="F_Start"></label> 
+                       <label>End time:<input type="time" name="F_End"></label>
+                        <br><!-- Saturday Time Field -->
+                        <label><input type="checkbox" name="Sa">Saturday</label> | 
+                        <label>Start time:<input type="time" name="Sa_Start"></label> 
+                        <label>End time:<input type="time" name="Sa_End"></label>
+                        <br><!-- Sunday Time Field -->
+                        <label><input type="checkbox" name="Su">Sunday</label> | 
+                        <label>Start time:<input type="time" name="Su_Start"></label> 
+                        <label>End time:<input type="time" name="Su_End"></label>
+                </div>
+                <br><!-- Reset and Submit buttons -->
+                <button type="reset">Clear</button>
+                <label>
+                    <strong>&LeftAngleBracket; NOTE: If you do not fill out at least one of the contact fields above I can not contact you back! &RightAngleBracket;</strong>
+                    <button type="submit">Submit</button>
+                </label>
+            </form>            
+    </section>
+    <section><!-- Silly quote section-->
     <h3>Favorite Quote:</h3>
     <blockquote><strong><i>&OpenCurlyDoubleQuote;A person who never made a mistake never tried anything new.&CloseCurlyDoubleQuote;</i></strong></blockquote> &dash;Einstein
     <img src="images/Einstein.jpg"
@@ -119,6 +197,7 @@
          width="200"
     >
     <p><i>&OpenCurlyDoubleQuote;And I try a lot.&CloseCurlyDoubleQuote;</i> &dash;Ben</p>
+    </section>
 </footer>
 </body>
 </html>
